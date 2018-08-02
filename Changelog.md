@@ -1,3 +1,3 @@
-1.0.0-Beta:
+1.0.0:
 
-* Still being worked on.
+* Initial release.
